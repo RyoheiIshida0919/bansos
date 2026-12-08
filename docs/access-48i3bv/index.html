@@ -79,6 +79,7 @@
     .access-h { font-size: 20px; margin: 48px 0 16px; }
     .access-body p, .access-body li { color: var(--text-mid); }
     .access-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+    .access-photos.is-one { grid-template-columns: 1fr; }
     .access-photo-img { position: relative; }
     .access-photo-img img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
     /* 写真と同じ1200×900の座標で描いた矢印・色付けを、写真の上にぴったり重ねる */
@@ -132,7 +133,7 @@
           <span class="access-step-num is-office"><svg viewBox="0 0 34 46" width="16" height="22" aria-hidden="true"><path d="M17 0C7.6 0 0 7.5 0 16.8 0 29.5 17 46 17 46s17-16.5 17-29.2C34 7.5 26.4 0 17 0z" fill="#fff"/><circle cx="17" cy="17" r="6" fill="#d93025"/></svg></span>
           <div>
             <h2>歩いて事務所へ（約2分）</h2>
-            <p>駐車場の入口から歩道に出て<strong>右へ</strong>。道沿いに約150m進むと、ひの歯科クリニック隣の栄光ビルです（2階）。地図の<span class="c-red">赤い点線</span>のとおりです。</p>
+            <p>駐車場の入口から歩道に出て<strong>右へ</strong>。道沿いに約150m進むと、ひの歯科クリニック隣の栄光ビルです（2階）。地図の<span class="c-red">赤い点線</span>と、下の写真の矢印のとおりです。</p>
           </div>
         </div>
       </div>
@@ -175,6 +176,18 @@
             <svg class="photo-mark" viewBox="0 0 1200 900" preserveAspectRatio="none" aria-hidden="true"><polygon points="215,320 400,306 600,306 728,466 455,500" fill="#1a5fd0" fill-opacity=".45" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><polygon points="215,320 400,306 600,306 728,466 455,500" fill="none" stroke="#1a5fd0" stroke-width="5" stroke-linejoin="round"/><path d="M1000 840 Q900 560 720 505" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round"/><polygon points="672,490 729,474 711,536" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M1000 840 Q900 560 720 505" fill="none" stroke="#1a5fd0" stroke-width="20" stroke-linecap="round"/><polygon points="672,490 729,474 711,536" fill="#1a5fd0" stroke="#1a5fd0" stroke-width="4" stroke-linejoin="round"/><rect x="315" y="373" width="310" height="64" rx="32" fill="#fff" stroke="#1a5fd0" stroke-width="5"/><text x="470" y="419" text-anchor="middle" font-size="40" font-weight="800" fill="#1a5fd0">ここも駐車OK</text><rect x="1020" y="600" width="140" height="64" rx="32" fill="#fff" stroke="#1a5fd0" stroke-width="5"/><text x="1090" y="646" text-anchor="middle" font-size="40" font-weight="800" fill="#1a5fd0">入口</text></svg>
           </div>
           <figcaption>入口を入ってすぐ左、緑のフェンスの手前（歩道側）の砂利です。ここにも停められます。</figcaption>
+        </figure>
+      </div>
+
+      <h2 class="access-h">駐車場から事務所へ（歩いて約2分）</h2>
+      <p>駐車場の入口から歩道に出て<strong>右へ</strong>。歩道をまっすぐ進むと、右手に白い建物の栄光ビルが見えます。事務所は2階です。</p>
+      <div class="access-photos is-one">
+        <figure class="access-photo">
+          <div class="access-photo-img">
+            <img src="walk-1.jpg" alt="駐車場から事務所へ向かう歩道。歩道に沿って赤い矢印が描かれ、正面右の白い建物に「栄光ビル（事務所は2階）」と書かれている" loading="lazy" width="1200" height="900">
+            <svg class="photo-mark" viewBox="0 0 1200 900" preserveAspectRatio="none" aria-hidden="true"><path d="M790 880 Q740 640 702 455" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round"/><polygon points="691,401 733,449 671,461" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M790 880 Q740 640 702 455" fill="none" stroke="#d93025" stroke-width="20" stroke-linecap="round"/><polygon points="691,401 733,449 671,461" fill="#d93025" stroke="#d93025" stroke-width="4" stroke-linejoin="round"/><rect x="580" y="120" width="500" height="64" rx="32" fill="#fff" stroke="#d93025" stroke-width="5"/><text x="830" y="166" text-anchor="middle" font-size="40" font-weight="800" fill="#b3261e">栄光ビル（事務所は2階）</text><rect x="830" y="590" width="300" height="64" rx="32" fill="#fff" stroke="#d93025" stroke-width="5"/><text x="980" y="636" text-anchor="middle" font-size="40" font-weight="800" fill="#b3261e">歩道をまっすぐ</text></svg>
+          </div>
+          <figcaption>途中の歩道から事務所の方を見たところ。矢印のように歩道をまっすぐ進み、正面右の白い建物が栄光ビルです。</figcaption>
         </figure>
       </div>
 
